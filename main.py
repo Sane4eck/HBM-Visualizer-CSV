@@ -7,7 +7,7 @@ from PyQt5.QtWidgets import (
     QApplication, QWidget, QLabel, QPushButton, QLineEdit,
     QGridLayout, QFileDialog, QCheckBox
 )
-from func import DataProcessor
+from service import DataProcessor
 from ico.icon_bese64 import icon_base64
 
 
